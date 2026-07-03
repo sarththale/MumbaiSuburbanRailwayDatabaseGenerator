@@ -1,0 +1,24 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+
+# Output
+output/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+# Input PDFs
+input/*.pdf
